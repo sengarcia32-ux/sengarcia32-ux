@@ -1,0 +1,57 @@
+# ---------------------------------------------------------------------------
+# Contribution snake  ::  SEN / purple cyberpunk profile
+#
+# Reads the contribution graph of the profile owner and renders it as an
+# animated SVG, then pushes the result to the `output` branch. README.md
+# points at that branch via raw.githubusercontent.com.
+#
+# Nothing here invents data: the snake only ever draws real contributions.
+# ---------------------------------------------------------------------------
+name: Generate Contribution Snake
+
+on:
+  # every 12 hours
+  schedule:
+    - cron: "0 */12 * * *"
+  # manual run from the Actions tab
+  workflow_dispatch:
+  # and on every push to the default branch
+  push:
+    branches:
+      - main
+
+# the job writes to the `output` branch of this repository
+permissions:
+  contents: write
+
+concurrency:
+  group: snake-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Render snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate snake animations
+        uses: Platane/snk@v3
+        id: snake
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          # one output per line:  <path>[?<options>]
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-neon.svg?color_snake=#a855f7&color_dots=#0d0117,#3b1e63,#6d28d9,#a855f7,#e9d5ff
+            dist/github-snake-neon.gif?color_snake=#a855f7&color_dots=#0d0117,#3b1e63,#6d28d9,#a855f7,#e9d5ff
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore(snake): regenerate contribution animation"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

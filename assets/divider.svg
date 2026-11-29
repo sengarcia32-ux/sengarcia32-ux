@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="14" viewBox="0 0 1000 14"
+     role="img" aria-label="Neon divider" preserveAspectRatio="none">
+  <title>Neon divider</title>
+  <defs>
+    <linearGradient id="dv-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.00" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="0.18" stop-color="#7c3aed" stop-opacity="0.75"/>
+      <stop offset="0.50" stop-color="#a855f7" stop-opacity="1"/>
+      <stop offset="0.82" stop-color="#7c3aed" stop-opacity="0.75"/>
+      <stop offset="1.00" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dv-glow" x="-5%" y="-400%" width="110%" height="900%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="dv-glow-sm" x="-20%" y="-400%" width="140%" height="900%">
+      <feGaussianBlur stdDeviation="1.4"/>
+    </filter>
+  </defs>
+
+  <!-- soft bed -->
+  <rect x="0" y="5.5" width="1000" height="3" fill="url(#dv-line)" filter="url(#dv-glow)" opacity="0.85"/>
+  <!-- crisp core -->
+  <rect x="0" y="6.5" width="1000" height="1" fill="url(#dv-line)"/>
+
+  <!-- end caps -->
+  <g fill="#a855f7" filter="url(#dv-glow-sm)">
+    <rect x="86" y="3" width="1.5" height="8" opacity="0.65"/>
+    <rect x="912" y="3" width="1.5" height="8" opacity="0.65"/>
+  </g>
+
+  <!-- travelling data pulse -->
+  <g filter="url(#dv-glow-sm)">
+    <circle cx="90" cy="7" r="3.2" fill="#e9d5ff">
+      <animate attributeName="cx" values="90;910;90" keyTimes="0;0.5;1" dur="7s"
+               calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.06;0.5;0.94;1"
+               dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="60" y="6.2" width="30" height="1.6" fill="#c4b5fd" opacity="0.55">
+      <animate attributeName="x" values="60;880;60" keyTimes="0;0.5;1" dur="7s"
+               calcMode="spline" keySplines="0.45 0 0.2 1;0.45 0 0.2 1" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

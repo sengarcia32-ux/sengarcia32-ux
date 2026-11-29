@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190"
+     role="img" aria-label="SEN — end of transmission">
+  <title>SEN — end of transmission</title>
+  <defs>
+    <radialGradient id="ft-horizon" cx="50%" cy="100%" r="78%">
+      <stop offset="0%"   stop-color="#7c3aed" stop-opacity="0.34"/>
+      <stop offset="45%"  stop-color="#4c1d95" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#04020a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ft-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"    stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="0.5"  stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="1"    stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="ft-glow" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="ft-glow-sm" x="-40%" y="-120%" width="180%" height="340%">
+      <feGaussianBlur stdDeviation="1.6"/>
+    </filter>
+    <clipPath id="ft-clip"><rect x="0" y="0" width="1000" height="190"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ft-clip)">
+    <rect width="1000" height="190" fill="#04020a"/>
+    <rect width="1000" height="190" fill="url(#ft-horizon)"/>
+
+    <!-- perspective floor -->
+    <g stroke="#7c3aed" fill="none">
+      <line x1="0" y1="152" x2="1000" y2="152" stroke-opacity="0.16"/>
+      <line x1="0" y1="161" x2="1000" y2="161" stroke-opacity="0.13"/>
+      <line x1="0" y1="173" x2="1000" y2="173" stroke-opacity="0.10"/>
+      <line x1="0" y1="188" x2="1000" y2="188" stroke-opacity="0.08"/>
+      <g stroke-opacity="0.09">
+        <line x1="500" y1="146" x2="-240" y2="190"/><line x1="500" y1="146" x2="60" y2="190"/>
+        <line x1="500" y1="146" x2="290" y2="190"/><line x1="500" y1="146" x2="430" y2="190"/>
+        <line x1="500" y1="146" x2="570" y2="190"/><line x1="500" y1="146" x2="710" y2="190"/>
+        <line x1="500" y1="146" x2="940" y2="190"/><line x1="500" y1="146" x2="1240" y2="190"/>
+      </g>
+    </g>
+
+    <!-- distant skyline -->
+    <path fill="#070312" stroke="#6d28d9" stroke-opacity="0.26" stroke-width="1"
+          d="M0,146 L0,104 L34,104 L34,86 L66,86 L66,112 L96,112 L96,70 L118,70 L118,96 L150,96
+             L150,118 L186,118 L186,78 L206,78 L206,58 L224,58 L224,100 L262,100 L262,120 L300,120
+             L300,92 L330,92 L330,64 L352,64 L352,108 L392,108 L392,124 L430,124 L430,88 L458,88
+             L458,112 L496,112 L496,74 L518,74 L518,98 L556,98 L556,122 L592,122 L592,90 L622,90
+             L622,66 L644,66 L644,106 L684,106 L684,126 L718,126 L718,94 L748,94 L748,72 L770,72
+             L770,110 L806,110 L806,124 L842,124 L842,84 L868,84 L868,108 L906,108 L906,96 L936,96
+             L936,118 L968,118 L968,100 L1000,100 L1000,146 Z"/>
+
+    <!-- lit windows -->
+    <g fill="#a855f7">
+      <g opacity="0.75">
+        <rect x="40" y="94" width="2" height="3"/><rect x="48" y="102" width="2" height="3"/>
+        <rect x="102" y="80" width="2" height="3"/><rect x="108" y="92" width="2" height="3"/>
+        <rect x="192" y="88" width="2" height="3"/><rect x="212" y="70" width="2" height="3"/>
+        <rect x="336" y="76" width="2" height="3"/><rect x="344" y="90" width="2" height="3"/>
+        <rect x="502" y="84" width="2" height="3"/><rect x="524" y="108" width="2" height="3"/>
+        <rect x="628" y="78" width="2" height="3"/><rect x="636" y="94" width="2" height="3"/>
+        <rect x="754" y="82" width="2" height="3"/><rect x="760" y="98" width="2" height="3"/>
+        <rect x="850" y="94" width="2" height="3"/><rect x="874" y="116" width="2" height="3"/>
+      </g>
+      <g opacity="0.55">
+        <animate attributeName="opacity" values="0.55;0.15;0.55" dur="3.4s" repeatCount="indefinite"/>
+        <rect x="70" y="96" width="2" height="3"/><rect x="156" y="104" width="2" height="3"/>
+        <rect x="268" y="108" width="2" height="3"/><rect x="398" y="112" width="2" height="3"/>
+        <rect x="562" y="106" width="2" height="3"/><rect x="690" y="114" width="2" height="3"/>
+        <rect x="812" y="118" width="2" height="3"/><rect x="942" y="106" width="2" height="3"/>
+      </g>
+    </g>
+
+    <!-- aerial beacons -->
+    <g fill="#d946ef" filter="url(#ft-glow-sm)">
+      <circle cx="215" cy="54" r="2">
+        <animate attributeName="opacity" values="1;0.1;1" dur="2.1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="633" cy="62" r="2">
+        <animate attributeName="opacity" values="0.1;1;0.1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- horizon -->
+    <rect x="0" y="145" width="1000" height="1.6" fill="url(#ft-fade)" filter="url(#ft-glow)" opacity="0.6"/>
+    <rect x="0" y="145.6" width="1000" height="0.8" fill="url(#ft-fade)"/>
+
+    <!-- wordmark -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+      <text x="500" y="40" fill="#e9d5ff" font-size="21" font-weight="700" letter-spacing="7"
+            filter="url(#ft-glow-sm)" opacity="0.95">END OF TRANSMISSION</text>
+      <text x="500" y="40" fill="#f5ecff" font-size="21" font-weight="700" letter-spacing="7">END OF TRANSMISSION</text>
+      <text x="500" y="64" fill="#a855f7" font-size="11" letter-spacing="3.4" opacity="0.8">
+        SEN :: FULL-STACK / REVERSE ENGINEERING / AI ENGINEERING
+      </text>
+      <text x="500" y="178" fill="#7c3aed" font-size="10" letter-spacing="2" opacity="0.65">
+        $ connection closed -- see you in the next build
+      </text>
+    </g>
+
+    <!-- status pill -->
+    <g transform="translate(500,92)">
+      <rect x="-86" y="-11" width="172" height="22" rx="11" fill="#0d0117"
+            stroke="#7c3aed" stroke-opacity="0.65"/>
+      <circle cx="-68" cy="0" r="3.4" fill="#d946ef" filter="url(#ft-glow-sm)">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="8" y="4" fill="#c4b5fd" font-size="10.5" text-anchor="middle" letter-spacing="2.4"
+            font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">SYSTEM STANDBY</text>
+    </g>
+
+    <!-- scan sweep -->
+    <rect x="-320" y="0" width="320" height="190" opacity="0.06" fill="#c4b5fd">
+      <animate attributeName="x" values="-320;1000" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="0" width="1000" height="1.2" fill="#c4b5fd" opacity="0.18">
+      <animate attributeName="y" values="-4;194" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- hud corners -->
+    <g stroke="#a855f7" stroke-opacity="0.5" stroke-width="2" fill="none">
+      <path d="M10,22 L10,10 L30,10"/><path d="M990,22 L990,10 L970,10"/>
+      <path d="M10,168 L10,180 L30,180"/><path d="M990,168 L990,180 L970,180"/>
+    </g>
+  </g>
+</svg>
